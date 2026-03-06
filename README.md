@@ -18,7 +18,7 @@ Follow these steps to get the project up and running on your own machine.
 
 1. Clone the repository:
    ```sh
-   git clone https://github.com/itsvijaysingh/alt-text-generator.git
+   git clone https://github.com/rioohxtcnode/aigenerator.git
    ```
    
 2. Install project dependencie using:
